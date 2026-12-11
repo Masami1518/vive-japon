@@ -43,8 +43,8 @@
 .slots { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .slot { display: grid; gap: 8px 18px; }
 @media (min-width: 760px) { .slot { grid-template-columns: 120px 1fr; align-items: start; } }
-.slot-label { font-family: var(--display); font-size: 1.15rem; color: var(--ai); padding-top: 6px; border-top: 3px solid var(--ai); }
-.slot-fullday .slot-label { color: var(--shu-text); border-color: var(--shu); }
+.slot-label { font-family: var(--display); font-size: 1.15rem; color: var(--ai); padding-top: 9px; box-shadow: inset 0 3px 0 var(--ai); }
+.slot-fullday .slot-label { color: var(--shu-text); box-shadow: inset 0 3px 0 var(--shu); }
 .stop { display: grid; grid-template-columns: 1fr; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 14px 30px -24px rgba(0, 0, 0, .5); }
 @media (min-width: 640px) { .stop { grid-template-columns: 200px 1fr; } }
 .stop > img { width: 100%; height: 100%; min-height: 150px; max-height: 220px; object-fit: cover; }
