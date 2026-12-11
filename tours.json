@@ -70,7 +70,19 @@
         "es": "Para conducir necesitas el permiso internacional (Convención de Ginebra 1949) o un carné japonés. Revisa los requisitos de la actividad antes de reservar.",
         "ja": "運転には国際運転免許証（1949年ジュネーブ条約）または日本の運転免許が必要です。予約前にツアーの条件をご確認ください。",
         "en": "To drive you need an International Driving Permit (1949 Geneva Convention) or a Japanese licence. Check the activity's requirements before booking."
-      }
+      },
+      "city": "tokyo",
+      "slots": [
+        "afternoon",
+        "evening",
+        "morning"
+      ],
+      "interests": [
+        "aventura"
+      ],
+      "not_for": [
+        "kids"
+      ]
     },
     {
       "gyg_id": 927754,
@@ -108,7 +120,18 @@
         "es": "En Japón solo se puede beber alcohol a partir de los 20 años.",
         "ja": "日本では20歳未満の飲酒は法律で禁止されています。",
         "en": "In Japan you must be 20 or older to drink alcohol."
-      }
+      },
+      "city": "tokyo",
+      "slots": [
+        "afternoon",
+        "evening"
+      ],
+      "interests": [
+        "comida"
+      ],
+      "not_for": [
+        "kids"
+      ]
     },
     {
       "gyg_id": 1125934,
@@ -146,7 +169,14 @@
         "es": "Revisa en la página de la actividad qué incluye el precio (billetes de tren, comidas) y el punto de encuentro en Osaka.",
         "ja": "料金に含まれるもの（新幹線のきっぷ、食事など）と大阪での集合場所は、ツアーのページでご確認ください。",
         "en": "Check on the activity page what the price includes (train tickets, meals) and the meeting point in Osaka."
-      }
+      },
+      "city": "osaka",
+      "slots": [
+        "fullday"
+      ],
+      "interests": [
+        "historia"
+      ]
     },
     {
       "gyg_id": 1378316,
@@ -184,7 +214,14 @@
         "es": "Para ver nieve, lo ideal es de diciembre a marzo. Hasta el parque se camina un sendero de montaña: lleva calzado cómodo y ropa de abrigo en invierno.",
         "ja": "雪景色を見るなら12月〜3月がおすすめ。公苑までは山道を歩くので、歩きやすい靴と、冬は防寒着をご用意ください。",
         "en": "For snow, December to March is best. You walk a mountain trail to the park: bring comfortable shoes, and warm clothes in winter."
-      }
+      },
+      "city": "tokyo",
+      "slots": [
+        "fullday"
+      ],
+      "interests": [
+        "naturaleza"
+      ]
     },
     {
       "gyg_id": 1430490,
@@ -223,7 +260,16 @@
         "ja": "日付・時間を選ぶときに、言語（スペイン語・英語など）を選べます。",
         "en": "Choose the language (Spanish or English) when you pick the date and time."
       },
-      "spanish": true
+      "spanish": true,
+      "city": "osaka",
+      "slots": [
+        "afternoon",
+        "morning",
+        "evening"
+      ],
+      "interests": [
+        "sumo"
+      ]
     },
     {
       "gyg_id": 556505,
@@ -256,7 +302,15 @@
           "E-ticket on your phone",
           "Right by Tennōji Station"
         ]
-      }
+      },
+      "city": "osaka",
+      "slots": [
+        "evening",
+        "afternoon"
+      ],
+      "interests": [
+        "vistas"
+      ]
     },
     {
       "gyg_id": 1468531,
@@ -294,7 +348,15 @@
         "es": "El presentador habla en inglés. Si prefieres español, mira también el espectáculo de sumo de Osaka.",
         "ja": "司会は英語です。スペイン語希望の方は大阪の相撲ショーもご覧ください。",
         "en": "The MC speaks English. If you prefer Spanish, see the Osaka sumo show too."
-      }
+      },
+      "city": "tokyo",
+      "slots": [
+        "evening",
+        "afternoon"
+      ],
+      "interests": [
+        "sumo"
+      ]
     },
     {
       "gyg_id": 989591,
@@ -332,7 +394,14 @@
         "es": "El Fuji no siempre se ve: depende del tiempo. Los días despejados de otoño e invierno suelen ser los mejores.",
         "ja": "富士山は天気によって見えない日もあります。晴れた秋冬の日が特におすすめです。",
         "en": "Fuji isn't always visible: it depends on the weather. Clear autumn and winter days are usually best."
-      }
+      },
+      "city": "tokyo",
+      "slots": [
+        "fullday"
+      ],
+      "interests": [
+        "naturaleza"
+      ]
     }
   ]
 }

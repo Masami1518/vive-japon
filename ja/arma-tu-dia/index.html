@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>あなたの1日を作ろう · Vive Japón</title>
+<meta name="description" content="都市・同行者・やりたいことを選ぶだけで、予約できる体験入りの1日プランができます。">
+<link rel="alternate" hreflang="es" href="../../arma-tu-dia/">
+<link rel="alternate" hreflang="ja" href="../../ja/arma-tu-dia/">
+<link rel="alternate" hreflang="en" href="../../en/arma-tu-dia/">
+<meta property="og:title" content="あなたの1日を作ろう · Vive Japón">
+<meta property="og:description" content="都市・同行者・やりたいことを選ぶだけで、予約できる体験入りの1日プランができます。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#1d2f5c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231d2f5c'/%3E%3Crect x='4' y='4' width='56' height='6' fill='%233b2a1e'/%3E%3Ccircle cx='32' cy='38' r='13' fill='%23c4381f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css?v=20261211b">
+<link rel="stylesheet" href="../../assets/plan.css?v=20261211b">
+<link rel="stylesheet" href="../../assets/dia.css?v=20261211b">
+<!-- GetYourGuide Analytics -->
+<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="FKH3YYZ"></script>
+<script src="../../assets/dia-data.js?v=20261211b" defer></script>
+<script src="../../assets/dia.js?v=20261211b" defer></script>
+</head>
+<body class="page-tours">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></symbol>
+</svg>
+<header class="top is-solid">
+  <a class="brand" href="../">Vive Jap<span>ó</span>n</a>
+  <nav aria-label="1日を作る">
+    <a class="navlink" href="../">トップ</a>
+    <div class="lang">
+      <a href="../../arma-tu-dia/" lang="es">ES</a>
+      <a href="../../ja/arma-tu-dia/" lang="ja" aria-current="true">日本語</a>
+      <a href="../../en/arma-tu-dia/" lang="en">EN</a>
+    </div>
+    <a class="btn btn-shu btn-sm mini-cta" href="../plan/">無料で相談</a>
+  </nav>
+</header>
+<main id="main">
+<section class="tours-hero on-ai">
+  <div class="wrap">
+    <div class="noren head-noren" aria-hidden="true"><span></span><span></span><span></span></div>
+    <h1>あなたの日本の1日を作ろう。</h1>
+    <p>3回タップするだけで、朝・昼・夜のプランが完成。体験はこのページでそのまま予約できます。</p>
+  </div>
+</section>
+<section class="sec builder">
+  <div class="wrap">
+    <div class="q-block"><h2 class="q-h"><span>1</span>どこで過ごしますか？</h2><div class="paths" id="q-city" role="radiogroup"></div></div>
+    <div class="q-block"><h2 class="q-h"><span>2</span>誰と行きますか？</h2><div class="chips" id="q-who" role="radiogroup"></div></div>
+    <div class="q-block"><h2 class="q-h"><span>3</span>何をしたいですか？</h2><p class="q-help">気になるものをすべて選んでください。</p><div class="tiles" id="q-what"></div></div>
+    <button type="button" class="btn btn-shu" id="build" disabled>プランを見る <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  </div>
+</section>
+<section class="sec" id="result" hidden aria-live="polite">
+  <div class="wrap">
+    <h2 id="plan-h"></h2>
+    <div id="plan"></div>
+    <div id="after" hidden>
+      <h2 class="upsell-h">旅をもっと充実させる</h2>
+      <p class="upsell-p">この1日以外に、まさができること。</p>
+      <div class="upsells"><a class="upsell" href="../plan/" data-upsell="host"><img src="https://images.unsplash.com/photo-1617870314635-fc819547ec11?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy"><div><h4>まさが一緒に回ります</h4><p>ローカルホストとして案内・通訳し、ガイドブックにない場所へ。料金はプランに応じて個別相談。</p><span class="tour-link">同行をお願いしたい <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a><a class="upsell" href="../plan/" data-upsell="travel"><img src="https://images.unsplash.com/photo-1763774978899-74480eee6ff9?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy"><div><h4>旅行全体のプランを無料で</h4><p>提携店のクーポン付きで、旅行の全日程をプランします。</p><span class="tour-link">全体を相談する <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a><a class="upsell" href="../plan/" data-upsell="study"><img src="https://images.unsplash.com/photo-1589935525482-047064b3796c?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy"><div><h4>日本で勉強してみる？</h4><p>レベルと予算に合う日本語学校選びを、無料でお手伝いします。</p><span class="tour-link">留学を相談する <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></div>
+      <div class="send">
+        <h3>仕上げはまさに任せる？</h3>
+        <p>このプランを送ってもらえれば、調整・レストラン・クーポンをすぐにご連絡します。無料です。</p>
+        <div class="actions">
+          <a class="btn btn-shu" id="send" href="../plan/">このプランをまさに送る <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button type="button" class="btn btn-ghost" id="copy">プランのリンクをコピー</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong style="color:#fff">Vive Japón</strong></p>
+    <p>一部のリンクはアフィリエイトリンク（GetYourGuide）です。お客様の料金は変わりません。</p>
+    <p class="credits">Fotos/Photos: <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a></p>
+    <p>© 2026 Vive Japón</p>
+  </div>
+</footer>
+</body>
+</html>

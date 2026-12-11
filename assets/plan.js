@@ -12,6 +12,26 @@
   var other = {};    // entry -> text typed in "Other"
   var cur = 0;       // index inside path()
 
+  /* pre-fill from "Arma tu día" (?dia=...&c=tokyo&w=1&i=sumo,comida&goto=travel|host|study) */
+  (function prefill() {
+    var q = new URLSearchParams(location.search);
+    if (q.get('from') !== 'dia') return;
+    var step = function (id) { return F.steps.filter(function (s) { return s.id === id; })[0]; };
+    var goto = q.get('goto') || 'travel';
+    var purpose = step('purpose').fields[0];
+    ans[purpose.entry] = purpose.choices[goto === 'study' ? 2 : 1]; // study -> "both" so the day plan is kept
+    var t1 = step('travel1').fields, t2 = step('travel2').fields, t3 = step('travel3').fields;
+    var w = parseInt(q.get('w'), 10);
+    if (w > -1 && t1[1].choices[w]) ans[t1[1].entry] = t1[1].choices[w];
+    var city = { tokyo: 0, osaka: 2 }[q.get('c')];
+    if (city !== undefined) ans[t1[4].entry] = [t1[4].choices[city]];
+    var map = { sumo: 0, cultura: 1, comida: 6, vistas: 8, naturaleza: 10 };
+    var picks = (q.get('i') || '').split(',').map(function (k) { return t2[0].choices[map[k]]; }).filter(Boolean);
+    if (picks.length) ans[t2[0].entry] = picks;
+    if (q.get('dia')) ans[t3[3].entry] = q.get('dia');
+    if (goto === 'host') { var h = step('host').fields[0]; ans[h.entry] = h.choices[0]; }
+  })();
+
   var stage = $('.stage'), sheet = $('.sheet-inner'), bodyEl = $('.step-body');
   var countEl = $('.count'), introEl = $('.intro');
   var btnBack = $('[data-back]'), btnNext = $('[data-next]'), sendErr = $('.send-err');

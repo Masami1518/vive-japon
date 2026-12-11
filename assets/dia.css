@@ -1,0 +1,85 @@
+/* Vive Japón — Arma tu día (uses .path / .chip from plan.css) */
+.builder .wrap { max-width: 1080px; }
+.q-block { margin-bottom: clamp(40px, 6vw, 72px); }
+.q-h { display: flex; gap: 14px; align-items: center; font-size: clamp(1.4rem, 2.8vw, 2rem); margin-bottom: 18px; }
+.q-h span {
+  flex: none; width: 44px; height: 52px; display: grid; place-items: center;
+  background: var(--ai); color: #fff; font-size: 1.2rem; border-top: 8px solid var(--wood);
+}
+.q-help { color: var(--sumi-2); margin: -8px 0 16px; }
+.builder .paths { grid-template-columns: repeat(2, 1fr); }
+.builder .path .card { grid-template-columns: 1fr; grid-template-rows: 180px auto; }
+@media (min-width: 700px) { .builder .path .card { grid-template-rows: 240px auto; } }
+
+/* interest tiles */
+.tiles { display: grid; gap: 10px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 760px) { .tiles { grid-template-columns: repeat(4, 1fr); } }
+.tile { position: relative; cursor: pointer; display: block; }
+.tile input { position: absolute; opacity: 0; }
+.tile-card { position: relative; display: block; aspect-ratio: 4 / 5; overflow: hidden; border-radius: var(--radius); background: var(--ai-deep); }
+.tile-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease), filter .3s; }
+.tile-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 33, 63, 0) 40%, rgba(20, 33, 63, .85) 100%); }
+.tile-card b {
+  position: absolute; left: 12px; right: 12px; bottom: 12px; z-index: 1; color: #fff;
+  font-family: var(--display); font-weight: 400; font-size: clamp(1rem, 1.6vw, 1.25rem); line-height: 1.15;
+}
+.tile:hover img { transform: scale(1.05); }
+.tile input:checked + .tile-card { box-shadow: 0 0 0 4px var(--shu); }
+.tile input:checked + .tile-card::before {
+  content: ""; position: absolute; top: 10px; right: 10px; z-index: 2; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--shu) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E") center / 18px no-repeat;
+}
+.tile input:focus-visible + .tile-card { outline: 3px solid var(--kincha); outline-offset: 3px; }
+#build { margin-top: 8px; }
+#build[disabled] { opacity: .45; cursor: not-allowed; transform: none; }
+
+/* result */
+#result { background: var(--washi-2); }
+#plan-h { font-size: clamp(1.9rem, 4.4vw, 3.4rem); margin-bottom: clamp(24px, 4vw, 48px); }
+.plan-empty { font-weight: 700; color: var(--sumi-2); }
+.day { margin-bottom: clamp(36px, 5vw, 64px); }
+.day h3 { margin-bottom: 18px; }
+.day h3 span { display: inline-block; background: var(--sumi); color: #fff; padding: 6px 14px 4px; font-size: 1.1rem; }
+.slots { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.slot { display: grid; gap: 8px 18px; }
+@media (min-width: 760px) { .slot { grid-template-columns: 120px 1fr; align-items: start; } }
+.slot-label { font-family: var(--display); font-size: 1.15rem; color: var(--ai); padding-top: 6px; border-top: 3px solid var(--ai); }
+.slot-fullday .slot-label { color: var(--shu-text); border-color: var(--shu); }
+.stop { display: grid; grid-template-columns: 1fr; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: 0 14px 30px -24px rgba(0, 0, 0, .5); }
+@media (min-width: 640px) { .stop { grid-template-columns: 200px 1fr; } }
+.stop > img { width: 100%; height: 100%; min-height: 150px; max-height: 220px; object-fit: cover; }
+@media (min-width: 640px) { .stop > img { max-height: none; } }
+.stop-body { padding: 16px 18px 18px; min-width: 0; }
+.stop h4 { font-family: var(--display); font-weight: 400; font-size: clamp(1.1rem, 1.8vw, 1.35rem); line-height: 1.2; margin: 8px 0 6px; }
+.stop p { margin: 0 0 12px; color: var(--sumi-2); font-size: .95rem; }
+.stop-badge { display: inline-block; font-size: .72rem; font-weight: 900; letter-spacing: .03em; color: var(--ai); background: #e6eaf4; padding: 3px 8px; border-radius: var(--radius); }
+.stop-badge.free { color: #3d3218; background: var(--kincha); }
+.is-tip { background: #fbfaf6; }
+.stop-actions { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.stop-actions .btn { width: auto; }
+.stop-remove { background: none; border: 0; font: inherit; font-size: .85rem; color: var(--sumi-2); text-decoration: underline; cursor: pointer; padding: 4px; }
+.stop-remove:hover { color: var(--shu-text); }
+.stop-widget { margin-top: 14px; }
+.stop-widget iframe { width: 100% !important; border: 0; }
+
+/* upsell + send */
+.upsell-h { font-size: clamp(1.7rem, 3.6vw, 2.8rem); margin: clamp(32px, 5vw, 56px) 0 8px; }
+.upsell-p { color: var(--sumi-2); margin-bottom: 22px; }
+.upsells { display: grid; gap: 12px; }
+@media (min-width: 860px) { .upsells { grid-template-columns: repeat(3, 1fr); } }
+.upsell { display: flex; flex-direction: column; background: #fff; border-radius: var(--radius); overflow: hidden; text-decoration: none; color: inherit; border-top: 8px solid var(--wood); transition: transform .3s var(--ease), box-shadow .3s; }
+.upsell:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -26px rgba(0, 0, 0, .55); }
+.upsell img { width: 100%; height: 150px; object-fit: cover; }
+.upsell div { padding: 16px 18px 20px; display: flex; flex-direction: column; flex: 1; }
+.upsell h4 { font-family: var(--display); font-weight: 400; font-size: 1.25rem; margin: 0 0 6px; }
+.upsell p { color: var(--sumi-2); font-size: .94rem; margin: 0 0 14px; flex: 1; }
+.upsell .tour-link { margin: 0; }
+.send { margin-top: clamp(40px, 6vw, 72px); background: var(--ai); color: #fff; padding: clamp(28px, 5vw, 56px); border-top: 12px solid var(--wood); }
+.send h3 { font-size: clamp(1.6rem, 3.4vw, 2.6rem); margin-bottom: .4em; }
+.send p { color: var(--ai-ink); max-width: 56ch; margin-bottom: 1.4rem; }
+.send .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.send .btn-ghost { color: #fff; }
+
+/* home hook */
+.hook .tiles { margin-bottom: 28px; }
+.hook a.tile { text-decoration: none; }

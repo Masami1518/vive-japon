@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your day in Japan · Vive Japón</title>
+<meta name="description" content="Pick a city, who you travel with and what you want to do: get a day plan with experiences you can book.">
+<link rel="alternate" hreflang="es" href="../../arma-tu-dia/">
+<link rel="alternate" hreflang="ja" href="../../ja/arma-tu-dia/">
+<link rel="alternate" hreflang="en" href="../../en/arma-tu-dia/">
+<meta property="og:title" content="Build your day in Japan · Vive Japón">
+<meta property="og:description" content="Pick a city, who you travel with and what you want to do: get a day plan with experiences you can book.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1526481280693-3bfa7568e0f3?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#1d2f5c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231d2f5c'/%3E%3Crect x='4' y='4' width='56' height='6' fill='%233b2a1e'/%3E%3Ccircle cx='32' cy='38' r='13' fill='%23c4381f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/style.css?v=20261211b">
+<link rel="stylesheet" href="../../assets/plan.css?v=20261211b">
+<link rel="stylesheet" href="../../assets/dia.css?v=20261211b">
+<!-- GetYourGuide Analytics -->
+<script async defer src="https://widget.getyourguide.com/dist/pa.umd.production.min.js" data-gyg-partner-id="FKH3YYZ"></script>
+<script src="../../assets/dia-data.js?v=20261211b" defer></script>
+<script src="../../assets/dia.js?v=20261211b" defer></script>
+</head>
+<body class="page-tours">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></symbol>
+</svg>
+<header class="top is-solid">
+  <a class="brand" href="../">Vive Jap<span>ó</span>n</a>
+  <nav aria-label="Build your day">
+    <a class="navlink" href="../">Home</a>
+    <div class="lang">
+      <a href="../../arma-tu-dia/" lang="es">ES</a>
+      <a href="../../ja/arma-tu-dia/" lang="ja">日本語</a>
+      <a href="../../en/arma-tu-dia/" lang="en" aria-current="true">EN</a>
+    </div>
+    <a class="btn btn-shu btn-sm mini-cta" href="../plan/">Plan for free</a>
+  </nav>
+</header>
+<main id="main">
+<section class="tours-hero on-ai">
+  <div class="wrap">
+    <div class="noren head-noren" aria-hidden="true"><span></span><span></span><span></span></div>
+    <h1>Build your day in Japan.</h1>
+    <p>Three taps and your plan is ready: morning, afternoon and night, with experiences you can book right here.</p>
+  </div>
+</section>
+<section class="sec builder">
+  <div class="wrap">
+    <div class="q-block"><h2 class="q-h"><span>1</span>Where are you spending the day?</h2><div class="paths" id="q-city" role="radiogroup"></div></div>
+    <div class="q-block"><h2 class="q-h"><span>2</span>Who are you travelling with?</h2><div class="chips" id="q-who" role="radiogroup"></div></div>
+    <div class="q-block"><h2 class="q-h"><span>3</span>What would you like to do?</h2><p class="q-help">Pick everything that appeals to you.</p><div class="tiles" id="q-what"></div></div>
+    <button type="button" class="btn btn-shu" id="build" disabled>See my plan <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+  </div>
+</section>
+<section class="sec" id="result" hidden aria-live="polite">
+  <div class="wrap">
+    <h2 id="plan-h"></h2>
+    <div id="plan"></div>
+    <div id="after" hidden>
+      <h2 class="upsell-h">Make the most of your trip</h2>
+      <p class="upsell-p">What else I can do for you beyond this day.</p>
+      <div class="upsells"><a class="upsell" href="../plan/" data-upsell="host"><img src="https://images.unsplash.com/photo-1617870314635-fc819547ec11?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy"><div><h4>I&#x27;ll join you in person</h4><p>As your local host: I guide, translate and take you to places guidebooks miss. Price depends on the plan.</p><span class="tour-link">I&#x27;d like you to join me <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a><a class="upsell" href="../plan/" data-upsell="travel"><img src="https://images.unsplash.com/photo-1763774978899-74480eee6ff9?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy"><div><h4>Your whole trip, for free</h4><p>I&#x27;ll plan every day of your trip, with restaurants, cafés and coupons from partner venues.</p><span class="tour-link">Plan my trip <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a><a class="upsell" href="../plan/" data-upsell="study"><img src="https://images.unsplash.com/photo-1589935525482-047064b3796c?auto=format&fit=crop&w=700&q=70" alt="" loading="lazy"><div><h4>What if you stayed to study?</h4><p>I help you choose a Japanese school for your level and budget. Free.</p><span class="tour-link">See study options <svg aria-hidden="true"><use href="#i-arrow"/></svg></span></div></a></div>
+      <div class="send">
+        <h3>Want it perfected?</h3>
+        <p>Send me this plan and I&#x27;ll get back right away with tweaks, restaurants and coupons. Free.</p>
+        <div class="actions">
+          <a class="btn btn-shu" id="send" href="../plan/">Send my plan to Masa <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <button type="button" class="btn btn-ghost" id="copy">Copy link to my plan</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <p><strong style="color:#fff">Vive Japón</strong></p>
+    <p>Some links are affiliate links (GetYourGuide): the price is the same for you.</p>
+    <p class="credits">Fotos/Photos: <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash</a></p>
+    <p>© 2026 Vive Japón</p>
+  </div>
+</footer>
+</body>
+</html>
