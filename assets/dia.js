@@ -162,7 +162,7 @@
       var stop = b.closest('.stop'), box = $('.stop-widget', stop);
       if (!box.firstChild) {
         box.innerHTML = '<div data-gyg-href="https://widget.getyourguide.com/default/availability.frame" data-gyg-tour-id="' + stop.getAttribute('data-id') +
-          '" data-gyg-locale-code="' + LOCALE + '" data-gyg-currency="' + CUR + '" data-gyg-widget="availability" data-gyg-partner-id="' + PID + '" data-gyg-cmp="arma-tu-dia"></div>';
+          '" data-gyg-locale-code="' + LOCALE + '" data-gyg-currency="' + CUR + '" data-gyg-widget="availability" data-gyg-partner-id="' + PID + '" data-gyg-cmp="arma-tu-dia" data-vj-link="' + stop.querySelector('.tour-link').href + '"></div>';
       }
       box.hidden = !box.hidden;
       b.textContent = box.hidden ? U.book : U.hide;

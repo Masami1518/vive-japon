@@ -372,3 +372,24 @@ footer .credits { margin-top: 1rem; opacity: .85; }
 .tours-cta p { color: #3d3218; margin: .8rem 0 1.6rem; }
 @media (min-width: 900px) { .tour:nth-child(even) { grid-template-columns: 1.05fr 1fr; } .tour:nth-child(even) .tour-widget { order: -1; } }
 .es-badge { display: inline-block; vertical-align: 1px; margin-left: 8px; background: var(--shu); color: #fff; font-weight: 900; font-size: .74rem; letter-spacing: .02em; padding: 3px 9px; border-radius: var(--radius); }
+
+/* ---------- cookie consent ---------- */
+.consent-bar {
+  position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 90;
+  max-width: 760px; margin-inline: auto;
+  background: var(--sumi); color: #fff; padding: 16px 18px; border-top: 6px solid var(--wood);
+  box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .6);
+  display: grid; gap: 12px;
+}
+@media (min-width: 720px) { .consent-bar { grid-template-columns: 1fr auto; align-items: center; gap: 20px; } }
+.consent-bar p { margin: 0; font-size: .9rem; line-height: 1.55; color: #ece8df; }
+.consent-actions { display: flex; gap: 10px; }
+.consent-actions .btn { flex: 1; justify-content: center; width: auto; white-space: nowrap; }
+.consent-reject { background: #fff; color: var(--sumi); }
+.consent-reject:hover { background: var(--washi-2); }
+.gyg-consent { background: var(--washi-2); padding: 18px; border-radius: var(--radius); }
+.gyg-consent p { margin: 0 0 12px; font-size: .92rem; color: var(--sumi-2); }
+.gyg-consent-actions { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+.gyg-consent-actions .btn { width: auto; }
+.linklike { background: none; border: 0; padding: 0; font: inherit; color: #fff; text-decoration: underline; cursor: pointer; }
+.consent-bar[hidden] { display: none; }
