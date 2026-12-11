@@ -90,9 +90,12 @@
     });
     var tips = D.tips[S.city] || {};
     if (!days.length && !picks.some(function (t) { return t.slots[0] === 'fullday'; })) days.push({}); // tips-only day
-    days.forEach(function (d) { SLOTS.forEach(function (s) { if (!d[s] && tips[s]) d[s] = { tip: tips[s] }; }); });
+    var used = {}; // each free tip appears once in the whole plan
+    days.forEach(function (d) { SLOTS.forEach(function (s) { if (!d[s] && tips[s] && !used[s]) { d[s] = { tip: tips[s] }; used[s] = 1; } }); });
     picks.filter(function (t) { return t.slots[0] === 'fullday'; }).forEach(function (t) {
-      days.push({ fullday: { tour: t }, evening: tips.after_daytrip ? { tip: tips.after_daytrip } : null });
+      var tip = tips.after_daytrip && !used.after ? { tip: tips.after_daytrip } : null;
+      used.after = 1;
+      days.push({ fullday: { tour: t }, evening: tip });
     });
     return { days: days, kidsOut: kidsOut };
   }
